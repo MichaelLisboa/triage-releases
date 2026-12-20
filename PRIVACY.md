@@ -1,6 +1,6 @@
 # Triage and your privacy
 
-This is what Triage 0.9 says about itself, word for word as it is in the app under Settings, Privacy and data. "I" is Triage.
+This is what Triage 0.10 says about itself, word for word as it is in the app under Settings, Privacy and data. "I" is Triage.
 
 **Read and sorted on this phone.** Unless you choose a company's AI in Settings, whatever you let me look at, I read on this phone and nowhere else: your calendar, contacts, health, steps, where you are, the apps you use, your mail and your messages. There's no Triage server, so none of it reaches the people who made me. None of it is shared with anyone, unless you link a family member's phone: then I tell them only what you said yes to.
 
@@ -51,11 +51,11 @@ This is what Triage 0.9 says about itself, word for word as it is in the app und
 - Microsoft's sign-in, for Outlook mailboxes. It is also asked, once, whether your mail domain (not your address) is one of its organisations, when the directory doesn't know your provider.
 - huggingface.co, only if you download Gemma 4.
 - OpenAI, Google or Anthropic, only if you choose its AI in Settings to read for me instead of the one on this phone: everything I read, sent with your own key, until you stop.
-- The place Triage is published, when you open it: I ask whether there is a newer version, and fetch it if you say so. Nothing about you is sent.
+- The place Triage is published, when you open it or tap Check for updates: I ask whether there is a newer version, and fetch it if you say so. Nothing about you is sent.
 - Google, the first time a message comes in a language I haven't translated before: your phone downloads that language, once, so I can translate it here. The message itself is never sent.
 - A newsletter's own unsubscribe address, only when you tap Unsubscribe: a request to stop, and nothing else about you.
 - Only if you allow Vanity: what needs you, who it's from, what it's about, what to do, why and by when, to the Vanity app on this phone, which passes it to your own Vanity server. Never whole messages, and never your passwords.
-- Only if you link a phone under Family: what you said yes to, to that person's phone and nobody else's. That is how many nights running you slept much less than usual and, only if you turn it on, the day and time of an appointment you may have missed. It goes through Google's message service, locked so only their phone can open it. Google can't read it, but it can see that your phone sent something, when, to which phone and from what internet address.
+- Only if you link a phone under Family: what you turned on there, to that person's phone and nobody else's. Each is off until you turn it on: that your watch saw you fall, and when; whether you're at home, at work or out, and since when; whether you're up, and when you usually are; whether you sleep, move about or have a heart at rest unlike your usual; the day and time of an appointment you may have missed; whether you're free, busy or travelling, and until when; and whether your phone's battery is low or charging. Never an address, a measurement or a message. It goes through Google's message service, locked so only their phone can open it. Google can't read it, but it can see that your phone sent something, when, to which phone and from what internet address.
 - If you turn on "Notice the places I stop", your phone's own location service works out where it is. With Google Location Accuracy on in your phone's settings, that service asks Google, as it does for any app. I don't send where you are to anyone.
 - Diagnostics that Google's on-device AI and translation libraries send to Google: device and app information, identifiers and performance figures. It never includes your mail or messages.
 
