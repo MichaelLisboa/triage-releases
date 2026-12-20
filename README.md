@@ -2,7 +2,7 @@
   <img src="assets/icon.png" alt="" width="88">
   <h1>Triage</h1>
   <p><b>Triage is your focus.</b><br>It learns your life patterns, and shows you only what you need to do, when you need to do it.</p>
-  <p><b>Private.</b> All of it happens on your phone, and nothing it reads leaves it unless you choose a company's AI in Settings. No server. No account. No sign-in.<br><b>Works with <a href="https://iamvanity.com">Vanity</a>.</b> If you use it, Triage can tell Vanity what needs you. Only what to do and when. Never your messages.</p>
+  <p><b>Private.</b> All of it happens on your phone, and nothing it reads leaves it unless you choose a company's AI in Settings or link a family member's phone. No server. No account. No sign-in.<br><b>Works with <a href="https://iamvanity.com">Vanity</a>.</b> If you use it, Triage can tell Vanity what needs you. Only what to do and when. Never your messages.</p>
   <p>
     <a href="https://github.com/MichaelLisboa/triage-releases/releases/latest"><img src="https://img.shields.io/github/v/release/MichaelLisboa/triage-releases?label=version&color=e8a33d" alt="Latest version"></a>
     <img src="https://img.shields.io/badge/Android-13%20or%20later-5b6470" alt="Android 13 or later">
@@ -11,7 +11,7 @@
     <img src="https://img.shields.io/badge/stage-alpha-5b6470" alt="Alpha">
   </p>
   <p>
-    <a href="https://github.com/MichaelLisboa/triage-releases/releases/download/v0.7/Triage-0.7.apk"><img src="assets/android.svg" alt="Download for Android" width="209"></a>
+    <a href="https://github.com/MichaelLisboa/triage-releases/releases/download/v0.8/Triage-0.8.apk"><img src="assets/android.svg" alt="Download for Android" width="209"></a>
   </p>
 </div>
 
@@ -35,7 +35,7 @@ It learns how your days go: when you wake, when you head out, when you work, whe
 
 It isn't an inbox. It isn't a calendar or a to-do list either. Mail and chats are some of what it notices, the same way sleep is. What it follows is your life: the things you're dealing with, like a trip, your taxes or a kitchen renovation, and the people in them.
 
-And all of it happens on your phone, unless you choose OpenAI, Gemini or Claude in Settings to do the reading. There is no Triage server. No account. No sign-in. Nothing you receive ever reaches me.
+And all of it happens on your phone, unless you choose OpenAI, Gemini or Claude in Settings to do the reading. Link a family member's phone and it tells them only what you said yes to. There is no Triage server. No account. No sign-in. Nothing you receive ever reaches me.
 
 ## What it does
 
@@ -46,6 +46,7 @@ And all of it happens on your phone, unless you choose OpenAI, Gemini or Claude 
 - **Keeps track of what others have.** Hand something on to someone, and Triage remembers they have it.
 - **Drafts your replies.** When something needs an answer, it writes one. You read it, and you press Send.
 - **Saves you a step.** Put the same music on at the same time every evening? It offers to put it on.
+- **Looks out for family.** Link with your dad's Triage, if he says yes, and it tells you when he's slept badly for a few nights or may have missed an appointment. Never where he is, and never his messages.
 - **Asks before it assumes.** When it isn't sure, it asks: is Saturday's dinner part of Dad's birthday? Which apps are for work? One tap, and it remembers.
 
 <sub>Every screen on this page shows a made-up day, with made-up people and places.</sub>
@@ -54,8 +55,7 @@ And all of it happens on your phone, unless you choose OpenAI, Gemini or Claude 
 
 It's an alpha, so some of Triage is still being built. Next:
 
-- **Matters from everything.** Your calendar and files you share into Triage, a PDF, a photo of a letter, a screenshot, filed under the right matter, not only what comes in by mail and chat.
-- **Promises both ways.** What you promised and what others promised you, in chats as well as mail.
+- **Files in your matters.** A PDF, a photo of a letter or a screenshot you share into Triage, filed under the right matter.
 - **Knowing when you need a break.**
 
 ## Who it's for
@@ -68,9 +68,9 @@ Triage hands you one thing. The rest can wait.
 
 | | Download | Runs on | Size |
 | --- | --- | --- | --- |
-| **Android** | [Triage-0.7.apk](https://github.com/MichaelLisboa/triage-releases/releases/download/v0.7/Triage-0.7.apk) | Android 13 or later | 55 MB |
+| **Android** | [Triage-0.8.apk](https://github.com/MichaelLisboa/triage-releases/releases/download/v0.8/Triage-0.8.apk) | Android 13 or later | 69 MB |
 
-This is version 0.7. It's an alpha. Things will break.
+This is version 0.8. It's an alpha. Things will break.
 
 ## What it needs
 
