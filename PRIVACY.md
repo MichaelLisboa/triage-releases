@@ -1,6 +1,6 @@
 # Triage and your privacy
 
-This is what Triage 0.14 says about itself, word for word as it is in the app under Settings, Privacy and data. "I" is Triage.
+This is what Triage 0.15 says about itself, word for word as it is in the app under Settings, Privacy and data. "I" is Triage.
 
 **Read and sorted on this phone.** Unless you choose a company's AI in Settings, whatever you let me look at, I read on this phone and nowhere else: your calendar, contacts, health, steps, where you are, the apps you use, your mail and your messages. There's no Triage server, so none of it reaches the people who made me. None of it is shared with anyone, unless you link someone else's phone: then I tell them only what you said yes to.
 
@@ -13,6 +13,7 @@ This is what Triage 0.14 says about itself, word for word as it is in the app un
 - If you turn on "Notice when I'm on the move": I learn whether you're still, walking, running, cycling or in a vehicle, which Android tells me when it changes. If you also allow nearby devices, I notice when your car's Bluetooth connects: only that it's a car kit, never its name.
 - If you turn on "Notice the places I stop": I take the locations other apps already asked for, which costs no battery, and ask where the phone is myself only when you stop and none is fresh. I also note the name of the wifi you're on at each place, so being on it again tells me where you are without asking.
 - If you turn on "Know how I slept": I read how long you slept last night from Health Connect, once a day, your heart rate of the last few minutes, and whether a workout is being recorded. If you allow it, I read these with Triage closed too.
+- Where you share how you are, under your watch: I look at which apps on this phone can save your sleep or heart, which of them last did and when, and the name of a watch that's connected. I keep none of that.
 - If you turn on "Notice what I listen to", and chats are on: I see which app is playing, the artist, and when it starts and stops. Android tells me the same way it shows me your chats.
 - If you turn on "Your contacts": I look up whoever wrote to you, and the others an email you open was sent to, in your contacts, by their email address or their name, for their photo and to know whether they're in your contacts. I read nothing else of a contact, and I never read your contacts as a list. When you call someone under Family and friends, I look them up by name to find how you can call them, and keep the way you pick.
 - If you turn on "Show today's plans": I read what's left of today in your calendar, each event's name and its times, and I show it on your list. I read the next five weeks too, and my AI looks at each event's name once to see which of your matters it's part of. If you've chosen an online AI, the name goes to it. I also read who's at your meetings, from a month back to two weeks ahead, except those with more than 12 guests: each guest's name and email address, and the meeting's name, which I keep on their card.
