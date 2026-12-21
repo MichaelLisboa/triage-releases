@@ -1,6 +1,6 @@
 # Triage and your privacy
 
-This is what Triage 0.15 says about itself, word for word as it is in the app under Settings, Privacy and data. "I" is Triage.
+This is what Triage 0.16 says about itself, word for word as it is in the app under Settings, Privacy and data. "I" is Triage.
 
 **Read and sorted on this phone.** Unless you choose a company's AI in Settings, whatever you let me look at, I read on this phone and nowhere else: your calendar, contacts, health, steps, where you are, the apps you use, your mail and your messages. There's no Triage server, so none of it reaches the people who made me. None of it is shared with anyone, unless you link someone else's phone: then I tell them only what you said yes to.
 
