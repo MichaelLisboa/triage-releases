@@ -2,7 +2,7 @@
   <img src="assets/icon.png" alt="" width="88">
   <h1>Triage</h1>
   <p><b>Triage is your focus.</b><br>It learns your life patterns, and shows you only what you need to do, when you need to do it.</p>
-  <p><b>Private.</b> All of it happens on your phone, and nothing it reads leaves it unless you choose a company's AI in Settings or link a family member's phone. No server. No account. No sign-in.<br><b>Works with <a href="https://iamvanity.com">Vanity</a>.</b> If you use it, Triage can tell Vanity what needs you. Only what to do and when. Never your messages.</p>
+  <p><b>Private.</b> All of it happens on your phone, and nothing it reads leaves it unless you choose a company's AI in Settings or link a family member's phone. No account. No sign-in.<br><b>Works with <a href="https://iamvanity.com">Vanity</a>.</b> If you use it, Triage can tell Vanity what needs you. Only what to do and when. Never your messages.</p>
   <p>
     <a href="https://github.com/MichaelLisboa/triage-releases/releases/latest"><img src="https://img.shields.io/github/v/release/MichaelLisboa/triage-releases?label=version&color=e8a33d" alt="Latest version"></a>
     <img src="https://img.shields.io/badge/Android-13%20or%20later-5b6470" alt="Android 13 or later">
@@ -11,7 +11,7 @@
     <img src="https://img.shields.io/badge/stage-alpha-5b6470" alt="Alpha">
   </p>
   <p>
-    <a href="https://github.com/MichaelLisboa/triage-releases/releases/download/v0.16/Triage-0.16.apk"><img src="assets/android.svg" alt="Download for Android" width="209"></a>
+    <a href="https://github.com/MichaelLisboa/triage-releases/releases/download/v0.17/Triage-0.17.apk"><img src="assets/android.svg" alt="Download for Android" width="209"></a>
   </p>
 </div>
 
@@ -35,7 +35,7 @@ It learns how your days go: when you wake, when you head out, when you work, whe
 
 It isn't an inbox. It isn't a calendar or a to-do list either. Mail and chats are some of what it notices, the same way sleep is. What it follows is your life: the things you're dealing with, like a trip, your taxes or a kitchen renovation, and the people in them.
 
-And all of it happens on your phone, unless you choose OpenAI, Gemini or Claude in Settings to do the reading. Link a family member's phone and it tells them only what you said yes to. There is no Triage server. No account. No sign-in. Nothing you receive ever reaches me.
+And all of it happens on your phone, unless you choose OpenAI, Gemini or Claude in Settings to do the reading. Link a family member's phone and it tells them only what you said yes to. No account. No sign-in. Nothing you receive ever reaches me. The link you make to join two phones waits on my site for a day so it can be short, locked, and only the link opens it.
 
 ## What it does
 
@@ -68,13 +68,13 @@ Triage hands you one thing. The rest can wait.
 
 | | Download | Runs on | Size |
 | --- | --- | --- | --- |
-| **Android** | [Triage-0.16.apk](https://github.com/MichaelLisboa/triage-releases/releases/download/v0.16/Triage-0.16.apk) | Android 13 or later | 56 MB |
+| **Android** | [Triage-0.17.apk](https://github.com/MichaelLisboa/triage-releases/releases/download/v0.17/Triage-0.17.apk) | Android 13 or later | 56 MB |
 
-This is version 0.16. It's an alpha. Things will break.
+This is version 0.17. It's an alpha. Things will break.
 
 ## What it needs
 
-- **A phone that can run AI by itself.** Some have it built in: recent Pixels, and Samsung's Galaxy S25, Z Flip7 and Z Fold7 or newer. On other phones with plenty of memory, around 12 GB, Triage downloads one, once: 2.6 GB. On a phone with neither, it says so and stops there.
+- **A phone that can run AI by itself.** Some have it built in: recent Pixels, and Samsung's Galaxy S25, Z Flip7 and Z Fold7 or newer. On other phones with plenty of memory, around 12 GB, Triage downloads one, once: 2.6 GB. On a phone with neither, you can still share how you're doing with your family, and with your own key for OpenAI, Gemini or Claude you get the rest too.
 - **English, for now.** It translates messages that arrive in other languages. Triage itself only speaks English.
 
 ## Your phone will complain
