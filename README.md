@@ -11,7 +11,7 @@
     <img src="https://img.shields.io/badge/stage-alpha-5b6470" alt="Alpha">
   </p>
   <p>
-    <a href="https://github.com/MichaelLisboa/triage-releases/releases/download/v0.20/Triage-0.20.apk"><img src="assets/android.svg" alt="Download for Android" width="209"></a>
+    <a href="https://github.com/MichaelLisboa/triage-releases/releases/download/v0.21/Triage-0.21.apk"><img src="assets/android.svg" alt="Download for Android" width="209"></a>
   </p>
 </div>
 
@@ -68,9 +68,9 @@ Triage hands you one thing. The rest can wait.
 
 | | Download | Runs on | Size |
 | --- | --- | --- | --- |
-| **Android** | [Triage-0.20.apk](https://github.com/MichaelLisboa/triage-releases/releases/download/v0.20/Triage-0.20.apk) | Android 13 or later | 56 MB |
+| **Android** | [Triage-0.21.apk](https://github.com/MichaelLisboa/triage-releases/releases/download/v0.21/Triage-0.21.apk) | Android 13 or later | 56 MB |
 
-This is version 0.20. It's an alpha. Things will break.
+This is version 0.21. It's an alpha. Things will break.
 
 ## What it needs
 
